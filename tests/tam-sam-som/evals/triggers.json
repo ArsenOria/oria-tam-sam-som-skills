@@ -1,0 +1,13 @@
+{
+  "skill": "tam-sam-som",
+  "should_trigger": [
+    "Calculate TAM, SAM, and SOM from these site counts and annual prices.",
+    "Check if my bottom-up market sizing counts are nested.",
+    "Turn these customer cohorts and contract value into an annual market-size estimate."
+  ],
+  "should_not_trigger": [
+    "Build a SOM sensitivity grid with multiple annual prices.",
+    "Review the sources behind an investor deck traction claim.",
+    "Plot a Marimekko chart of market segments."
+  ]
+}

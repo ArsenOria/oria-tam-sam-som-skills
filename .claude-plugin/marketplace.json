@@ -1,0 +1,14 @@
+{
+  "name": "oria-tam-sam-som-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-tam-sam-som",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Calculate bottom-up TAM, SAM, and SOM and build a sourced sensitivity table."
+    }
+  ]
+}

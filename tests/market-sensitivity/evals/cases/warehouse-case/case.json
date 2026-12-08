@@ -1,0 +1,7 @@
+{
+  "script": "skills/market-sensitivity/scripts/build_sensitivity.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

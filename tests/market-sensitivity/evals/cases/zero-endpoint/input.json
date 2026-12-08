@@ -1,0 +1,27 @@
+{
+  "market": "Synthetic empty launch region",
+  "customer_unit": "One warehouse site",
+  "count_as_of": "2026-12-01",
+  "som_by": "2029-12-31",
+  "currency": "EUR",
+  "sam_customers": 0,
+  "sam_source": "Synthetic launch roster",
+  "base_customers": 0,
+  "base_annual_contract_value": "5.50",
+  "customer_options": [
+    {
+      "customers": 0,
+      "source": "Synthetic launch plan"
+    }
+  ],
+  "price_options": [
+    {
+      "annual_contract_value": "10.05",
+      "source": "Synthetic high pricing case"
+    },
+    {
+      "annual_contract_value": "5.50",
+      "source": "Synthetic base pricing case"
+    }
+  ]
+}

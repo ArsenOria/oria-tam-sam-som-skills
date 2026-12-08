@@ -1,0 +1,7 @@
+{
+  "script": "skills/tam-sam-som/scripts/size_market.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

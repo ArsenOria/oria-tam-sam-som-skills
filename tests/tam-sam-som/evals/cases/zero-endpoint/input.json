@@ -1,0 +1,24 @@
+{
+  "market": "Synthetic lab scheduling software",
+  "customer_unit": "One laboratory",
+  "count_as_of": "2026-12-01",
+  "som_by": "2029-12-31",
+  "currency": "EUR",
+  "annual_contract_value": "225.75",
+  "price_source": "Synthetic lab price assumption",
+  "tam": {
+    "customers": 200,
+    "scope": "Modeled TAM cohort",
+    "source": "Synthetic lab cohort schedule"
+  },
+  "sam": {
+    "customers": 80,
+    "scope": "Modeled SAM cohort",
+    "source": "Synthetic lab cohort schedule"
+  },
+  "som": {
+    "customers": 0,
+    "scope": "Modeled SOM cohort",
+    "source": "Synthetic lab cohort schedule"
+  }
+}

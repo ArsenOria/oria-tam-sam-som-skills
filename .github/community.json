@@ -1,0 +1,56 @@
+{
+  "project": "Oria - TAM SAM SOM Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Calculate bottom-up TAM, SAM, and SOM with a stated customer denominator, time basis, and source locators.",
+    "Build a labeled scenario grid for annualized SOM and highlight the base case.",
+    "Ship synthetic examples, 13 unit tests, four exact-output evals, and two installed Claude Code run records."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "Stripe market-sizing guide",
+      "url": "https://stripe.com/resources/more/tam-sam-and-som",
+      "role": "Bottom-up opportunity calculations and distinctions among TAM, SAM, and SOM."
+    },
+    {
+      "name": "U.S. Census Business Builder FAQ",
+      "url": "https://www.census.gov/data/data-tools/cbb/help/faqs.html",
+      "role": "Public establishment and consumer data context for reviewers sourcing their own customer counts."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

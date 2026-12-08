@@ -1,0 +1,13 @@
+{
+  "skill": "market-sensitivity",
+  "should_trigger": [
+    "Build a two-axis SOM sensitivity grid for my market-sizing slide.",
+    "How does the annual opportunity change if price and customer capture vary?",
+    "Prepare a slide assumptions table for these three pricing and adoption cases."
+  ],
+  "should_not_trigger": [
+    "Calculate a single TAM, SAM, and SOM estimate.",
+    "Check the title and layout of these consulting slides.",
+    "Extract figures from this Word document."
+  ]
+}

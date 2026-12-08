@@ -1,0 +1,21 @@
+{
+  "market": "Warehouse scheduling software",
+  "customer_unit": "One warehouse site",
+  "count_as_of": "2026-12-01",
+  "som_by": "2029-12-31",
+  "currency": "USD",
+  "sam_customers": 3000,
+  "sam_source": "Synthetic market notes, Serviceable sites",
+  "base_customers": 180,
+  "base_annual_contract_value": "4800",
+  "customer_options": [
+    {"customers": 90, "source": "Synthetic market notes, Endpoint options, downside"},
+    {"customers": 180, "source": "Synthetic market notes, Endpoint options, base"},
+    {"customers": 270, "source": "Synthetic market notes, Endpoint options, upside"}
+  ],
+  "price_options": [
+    {"annual_contract_value": "4000", "source": "Synthetic market notes, Contract values, low"},
+    {"annual_contract_value": "4800", "source": "Synthetic market notes, Contract values, base"},
+    {"annual_contract_value": "5600", "source": "Synthetic market notes, Contract values, high"}
+  ]
+}

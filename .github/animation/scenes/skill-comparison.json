@@ -1,0 +1,31 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["TAM SAM SOM"],
+    "description": "Size a market from supplied counts and contract values. Compare endpoint scenarios.",
+    "result": {
+      "label": "Claude market sizing",
+      "value": "USD 864K base SOM",
+      "detail": "180 sites at USD 4,800 per site annually by the end of 2029."
+    },
+    "draft": {
+      "label": "Market sizing inputs",
+      "headline": "Warehouse market opportunity",
+      "rows": [["Eligible warehouse sites", "12,000"], ["Serviceable warehouse sites", "3,000"], ["Modeled paying sites", "180 by end of 2029"]],
+      "note": "Base annual contract value: USD 4,800 per site.",
+      "highlight": false
+    },
+    "slide": {
+      "eyebrow": "Warehouse scheduling / Annualized market size",
+      "headline": "USD 864K in annualized SOM",
+      "exhibit": {
+        "type": "bars",
+        "values": [{"label": "TAM", "value": 57.6, "display": "USD 57.6M"}, {"label": "SAM", "value": 14.4, "display": "USD 14.4M"}, {"label": "SOM", "value": 0.864, "display": "USD 864K"}]
+      },
+      "note": "Source: synthetic market notes. The SOM scenario uses an end-2029 count."
+    },
+    "flow": ["Calculate TAM, SAM and SOM", "Compare endpoint scenarios", "Export editable PowerPoint with Oria"]
+  }
+}
